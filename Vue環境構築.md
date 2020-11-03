@@ -15,3 +15,7 @@
 ## Vue Clientの実行
 
 参考：https://dev.classmethod.jp/articles/change-vue-project-devserver-port/
+
+## ※パワーシェルでエラーが出る場合
+
+参考：https://qiita.com/ponsuke0531/items/4629626a3e84bcd9398f
